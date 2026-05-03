@@ -74,6 +74,9 @@ npm run db:processor
 
 Open `http://localhost:8000`
 
+### Step 5 — Test real-time (for demo video)
+Open two browser windows side by side (or two different browsers). Register two different accounts, log in on each, click Start Sharing on both. You'll see each other's markers move on the map in real time.
+
 ## Environment Variables
 
 ```env
